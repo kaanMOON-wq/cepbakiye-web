@@ -70,7 +70,7 @@ export function SiteFooter({ isDark }: SiteFooterProps) {
             backgroundClip: 'text',
             color: 'transparent',
           }}
-          className="-mb-[0.16em] whitespace-nowrap text-[clamp(3.6rem,14.5vw,10.5rem)] font-extrabold leading-[0.88] tracking-[-0.055em]"
+          className="-mb-[0.16em] whitespace-nowrap text-[clamp(2.5rem,13.5vw,10.5rem)] font-extrabold leading-[0.88] tracking-[-0.055em]"
         >
           Cep Bakiye
         </p>

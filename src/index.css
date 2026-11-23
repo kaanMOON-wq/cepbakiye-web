@@ -77,6 +77,8 @@
     scroll-padding-block-start: 80px;
     background-color: var(--cb-canvas);
     color: var(--cb-ink-primary);
+    overflow-x: clip;
+    max-width: 100%;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -85,6 +87,7 @@
     background-color: var(--cb-canvas);
     color: var(--cb-ink-primary);
     overflow-x: clip;
+    max-width: 100%;
   }
 
   ::selection {

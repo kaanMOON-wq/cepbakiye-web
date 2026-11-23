@@ -104,7 +104,7 @@ export function ClickSpark({
       <canvas
         ref={canvasRef}
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-4 z-20 h-[calc(100%+32px)] w-[calc(100%+32px)]"
+        className="pointer-events-none absolute inset-0 z-20 h-full w-full sm:-inset-4 sm:h-[calc(100%+32px)] sm:w-[calc(100%+32px)]"
       />
       {children}
     </div>

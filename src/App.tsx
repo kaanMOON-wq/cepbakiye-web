@@ -96,7 +96,7 @@ export default function App() {
           backgroundColor: 'var(--cb-canvas)',
           color: 'var(--cb-ink-primary)',
         }}
-        className="min-h-dvh"
+        className="min-h-dvh overflow-x-clip"
       >
         {/* Sticky Floating Navigation */}
         <header
@@ -170,7 +170,7 @@ export default function App() {
         {/* Continuous Architectural Guide Rail Container (Freebuff-style vertical lines + □ nodes) */}
         <div
           style={{ borderColor: 'var(--cb-border)' }}
-          className="mx-auto max-w-[1080px] lg:border-x"
+          className="mx-auto max-w-[1080px] overflow-x-clip lg:border-x"
         >
           <main>
             {/* HERO — Editorial Centered Display + Subtle DotGrid + Giant Live Interactive Stage */}
