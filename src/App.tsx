@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import { ArrowRight, CheckCircle2, Download, Moon, Sun } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   APK_FILENAME,
   APK_SIZE,
@@ -379,6 +380,7 @@ export default function App() {
           <RailDivider />
           <SiteFooter isDark={isDark} />
         </div>
+        <Analytics />
       </div>
     </MotionConfig>
   );
